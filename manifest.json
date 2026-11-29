@@ -1766,6 +1766,52 @@
       },
       "video": "media/video/18.mp4",
       "cover": "media/cover/18.webp"
+    },
+    {
+      "id": "video-19",
+      "title": {
+        "zh": "紫电执锋",
+        "en": "Violet Blade"
+      },
+      "video": "media/video/19.mp4",
+      "cover": "media/cover/19.webp"
+    },
+    {
+      "id": "video-20",
+      "title": {
+        "zh": "水墨问道",
+        "en": "Inkbound Duel"
+      },
+      "video": "media/video/20.mp4",
+      "cover": "media/cover/20.webp"
+    },
+    {
+      "id": "video-21",
+      "title": {
+        "zh": "火轮醒狮",
+        "en": "Lionfire"
+      },
+      "video": "media/video/21.mp4",
+      "cover": "media/cover/21.webp"
+    },
+    {
+      "id": "video-22",
+      "title": {
+        "zh": "云水行迹",
+        "en": "Cloudborne Passage"
+      },
+      "video": "media/video/22.mp4",
+      "cover": "media/cover/22.webp"
+    },
+    {
+      "id": "video-23",
+      "title": {
+        "zh": "九霄破阵",
+        "en": "Skyward Break"
+      },
+      "video": "media/video/23.mp4",
+      "cover": "media/cover/23.webp"
     }
   ]
 }
+
